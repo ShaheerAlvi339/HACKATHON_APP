@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HeatClean — Cleanup Jobs</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="81bbc23cbd4ad146===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'caution': '#8A5300',
+        'on-caution': '#FFFFFF',
+        'caution-container': '#FFF0C2',
+        'on-caution-container': '#5C3600',
+        'water': '#0061A4',
+        'on-water': '#FFFFFF',
+        'water-container': '#D1E4FF',
+        'on-water-container': '#001D36',
+        'light-primary': '#005E3B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#16794F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#456552',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4E8CF',
+        'light-on-secondary-container': '#173626',
+        'light-tertiary': '#89383C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A74F53',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F6FBF4',
+        'light-on-background': '#181D19',
+        'light-surface': '#F6FBF4',
+        'light-surface-dim': '#D7DBD5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EF',
+        'light-surface-container': '#EBEFE9',
+        'light-surface-container-high': '#E5E9E3',
+        'light-surface-container-highest': '#DFE4DE',
+        'light-on-surface': '#181D19',
+        'light-surface-variant': '#DAE5DB',
+        'light-on-surface-variant': '#3F4942',
+        'light-outline': '#6F7A71',
+        'light-outline-variant': '#BEC9BF',
+        'light-inverse-surface': '#2D322E',
+        'light-inverse-on-surface': '#EEF2EC',
+        'light-inverse-primary': '#7FD9A7',
+        'dark-primary': '#7FD9A7',
+        'dark-on-primary': '#003821',
+        'dark-primary-container': '#16794F',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#ABCFB7',
+        'dark-on-secondary': '#173626',
+        'dark-secondary-container': '#30503D',
+        'dark-on-secondary-container': '#E8F4E9',
+        'dark-tertiary': '#FFB3B4',
+        'dark-on-tertiary': '#5D161D',
+        'dark-tertiary-container': '#A74F53',
+        'dark-on-tertiary-container': '#FFE6E5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101411',
+        'dark-on-background': '#DFE4DE',
+        'dark-surface': '#101411',
+        'dark-surface-dim': '#101411',
+        'dark-surface-bright': '#353A36',
+        'dark-surface-container-lowest': '#0B0F0C',
+        'dark-surface-container-low': '#181D19',
+        'dark-surface-container': '#1C211D',
+        'dark-surface-container-high': '#262B27',
+        'dark-surface-container-highest': '#313632',
+        'dark-on-surface': '#DFE4DE',
+        'dark-surface-variant': '#3F4942',
+        'dark-on-surface-variant': '#BEC9BF',
+        'dark-outline': '#88938A',
+        'dark-outline-variant': '#3F4942',
+        'dark-inverse-surface': '#DFE4DE',
+        'dark-inverse-on-surface': '#2D322E',
+        'dark-inverse-primary': '#006C44',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Wix Madefor Display"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-screen max-w-md mx-auto bg-light-surface flex flex-col">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md bg-light-surface-container-lowest border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+      <div>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Safai Kaam · Jobs</h1>
+        <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Sorted by urgency · Karachi</p>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-caution-container text-on-caution-container">
+        <span class="material-symbols-outlined text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;">wb_sunny</span>
+        <span data-design-text-token="label-sm" class="text-label-sm tabular-nums">41°C</span>
+      </span>
+    </header>
+
+    <!-- Jobs List -->
+    <main class="flex-1 px-page-margin py-gutter-lg pb-28 flex flex-col gap-gutter-md">
+
+      <!-- Job 1: Urgency 5/5 (New -> Claim) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCqB3wH8cucJi5W_el9XoKWN8bJVJkI8ri6nc57wM8FyNU9Cckm8F5itduX6rrGeeOmVKUkrq5iRDnZ5-zkTxfDYjd6hxtEvD-btViy-u-q9fJWEvNLxN1AYWbTEBPk5h2R5YKVc2aud-zh541wMYgN0sPzQXWRMaqWFIRX9TzZhH1HNu6YdiPim89RX58pygzTL9UqRZLJIyawmjN9A1llul_41C5emVQDcks5fv7ZZSnJ7r9EgQtbbo5QgDMyeA" alt="Gulshan Block 13D garbage pile" class="w-20 h-20 rounded-DEFAULT object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="f9840ea990cd31ac===../../images/garbage_pile_gulshan.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                <span data-design-text-token="label-sm" class="text-label-sm font-mono tabular-nums">Urgency 5/5</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">280 m</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gulshan Block 13D Wall</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Plastic &amp; household bags · Gloves, Bags</p>
+          </div>
+        </div>
+        <footer>
+          <button type="button" onclick="toggleJobState(this)" data-state="open" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="text-label-lg">Kaam Uthao · Claim</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Job 2: Urgency 4/5 (Claimed -> Mark Done) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBXl7ax_yvbbeWcURfiqVkVekay8DD_7RuEtNWRE5BtcptkwgQqSueYjZo-bhtrKIac4kaWv7h_CcAuwBRqY2VVgTCvfH1_mWPOc4bQuwYQWVaEq7w0gIWkDKsJ7fHasSLcjZIgpf_FKRBZBItqfCIz92HMAo9VgFdNPZaSpcgHjTiLBCL1z88p9sn2oE_wj-Y2mgfJ6G9Nje2OctbzlyZ6wQ1nMp36-WDRs7cupezRkOZBLjrkFlw_oU-VNjG" alt="Saddar Empress Market garbage pile" class="w-20 h-20 rounded-DEFAULT object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="ae615c7dfdd39303===../../images/garbage_pile_saddar.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-caution-container text-on-caution-container">
+                <span data-design-text-token="label-sm" class="text-label-sm font-mono tabular-nums">Urgency 4/5 · Claimed</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">650 m</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Saddar Market Corner</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Cardboard &amp; market waste · Truck needed</p>
+          </div>
+        </div>
+        <footer>
+          <button type="button" onclick="toggleJobState(this)" data-state="claimed" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-caution text-on-caution font-label hover:opacity-90 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="text-label-lg">Ho Gaya · Mark Done</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Job 3: Urgency 3/5 (New -> Claim) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfko-1OQzSk1Ne2PWtk31bk_pcvs-CkCZBmn81z6d2JqRqHi-OEu9RlQQnW-kQbgrM2YsGqtJVp3vb1H22Aljny4xNqZgKRxJWcDh9J_a16UDXJkXoZehBEzF5EnInPuJyc1FQ4lQrKjIHvjp1dG2cYzAbqrQGAMmTxExRJNWlTwJReUF5H1N2KyoG1BzYT_XOwllgB0uYKwOuNXMfeJIXqGcgUA2QKl_yfQq_Xo0BttnbI-2X3KpQefvGWvml" alt="Clifton sidewalk litter" class="w-20 h-20 rounded-DEFAULT object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="e6531aa7f8c0cccf===../../images/garbage_pile_clifton.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high text-light-on-surface">
+                <span data-design-text-token="label-sm" class="text-label-sm font-mono tabular-nums">Urgency 3/5</span>
+              </span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">1.2 km</span>
+            </div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Clifton Block 5 Curb</h2>
+            <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant text-balance">Plastic cups &amp; wrappers · Gloves, Bags</p>
+          </div>
+        </div>
+        <footer>
+          <button type="button" onclick="toggleJobState(this)" data-state="open" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="text-label-lg">Kaam Uthao · Claim</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+
+    <!-- Shared Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-sm">
+      <div class="grid grid-cols-4 gap-gutter-xs">
+        <a href="../home-map/HomeMap.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">map</span>
+          <span data-design-text-token="label-sm" class="text-label-sm">Map</span>
+        </a>
+        <a href="../report-garbage/ReportGarbage.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">add_a_photo</span>
+          <span data-design-text-token="label-sm" class="text-label-sm">Report</span>
+        </a>
+        <a href="../cleanup-jobs/CleanupJobs.html" aria-current="page" class="flex flex-col items-center justify-center py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">cleaning_services</span>
+          <span data-design-text-token="label-sm" class="text-label-sm">Jobs</span>
+        </a>
+        <a href="../heat-safety/HeatSafety.html" class="flex flex-col items-center justify-center py-gutter-xs rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">thermostat</span>
+          <span data-design-text-token="label-sm" class="text-label-sm">Heat</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    function toggleJobState(btn) {
+      const state = btn.getAttribute('data-state');
+      const label = btn.querySelector('span');
+      if (state === 'open') {
+        btn.setAttribute('data-state', 'claimed');
+        btn.className = 'w-full min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-caution text-on-caution font-label hover:opacity-90 transition-colors duration-state-change ease-state-change';
+        label.textContent = 'Ho Gaya · Mark Done';
+      } else if (state === 'claimed') {
+        btn.setAttribute('data-state', 'done');
+        btn.disabled = true;
+        btn.className = 'w-full min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container font-label cursor-default';
+        label.textContent = 'Saaf Ho Gaya · Cleaned';
+      }
+    }
+  </script>
+
+
+</body></html>

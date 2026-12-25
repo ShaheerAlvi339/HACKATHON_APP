@@ -1,0 +1,6 @@
+{
+  "name": "HeatClean Karachi",
+  "description": "Community garbage reporting, AI waste analysis, cleanup jobs, and heat safety map for Karachi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
